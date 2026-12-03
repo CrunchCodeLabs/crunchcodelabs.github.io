@@ -62,14 +62,14 @@ When using the app, you agree not to:
 
 ## 6. Rewarded ads and Ad-free for life
 
-The app is free and supported by ads from Google AdMob. A small banner ad may appear at the
-bottom of some screens, currently Ready, Check and Logbook. A few features, currently adding a
+The app is free and supported by ads from Google AdMob. An ad marked "Ad" may appear among
+the content of some screens, currently Ready, the end of a check and the Logbook. A few features, currently adding a
 second van, exporting a PDF and reading an invoice from a photo, also ask you to watch a short
 rewarded video ad each time. Watching is always your choice. If no ad is available, the
 feature may be let through without one.
 
 You can instead buy **Ad-free for life**, a one-off in-app purchase through Google Play that
-removes the banner ads and the rewarded ads for as long as the app is offered. It is linked to your Google account and
+removes those ads and the rewarded ads for as long as the app is offered. It is linked to your Google account and
 can be restored on another device with "Restore purchases". Payment, refunds and receipts are
 handled by Google Play under its terms. Which features use an ad may change in a future
 version, but Ad-free for life will continue to remove the ads for the features it covers.
