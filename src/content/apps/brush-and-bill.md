@@ -20,6 +20,7 @@ screenshots:
   - brush-and-bill/screens/06_customers.png
   - brush-and-bill/screens/07_invoice.png
   - brush-and-bill/screens/08_dark.png
+  - brush-and-bill/screens/09_pro.png
 features:
   - title: One tap and the clock is running
     body: Time each mini on its own. The timer keeps going when the app is closed, with a Stop button right in the notification.
@@ -31,8 +32,8 @@ features:
     body: Numbered PDF invoices with deposit, balance, tax and a PAID stamp, plus an optional page of finished photos.
   - title: Recipes and progress photos
     body: Keep the paint recipe with each mini and before, during and after photos with each order.
-  - title: Yours, offline
-    body: No account. Everything stays on your phone, with one-file backups and CSV export for your accountant.
+  - title: Three orders free, then Pro
+    body: Try it on three commissions free. Brush & Bill Pro, monthly or yearly with a 7-day free trial, unlocks unlimited orders and removes ads.
 support:
   email: crunchcodelabs@gmail.com
   donate: https://buymeacoffee.com/crunchcodelabs
@@ -57,3 +58,6 @@ When the work is done, make a numbered PDF invoice with deposit, balance and a P
 or share a before-and-after card of the finished piece. There's no account and nothing to
 sign up for: your orders, photos and customers stay on your phone, with one-file backups
 and a CSV export for spreadsheets.
+
+Your first three orders are free. Brush & Bill Pro, monthly or yearly with a 7-day free
+trial, unlocks unlimited orders and removes the ads.

@@ -53,17 +53,39 @@ You agree not to:
 *   Issue invoices you know to be false or misleading
 *   Use the app for anything unlawful
 
-## 6. Price
+## 6. Free orders, Brush & Bill Pro and ads
 
-The app is free to download and use, and shows no ads. If paid features are offered in a
-future version, their price and terms will be shown before you buy, and purchases will be
-handled by Google Play under its terms.
+The app is free to download. Without a subscription you can add up to **three orders** on an
+install; deleting an order does not give that slot back. Orders you have added stay available
+to view, edit, time and invoice whether or not you subscribe. Free use is supported by ads
+from Google AdMob, marked "Ad", which appear in some screens such as below the orders list and
+in Reports.
+
+**Brush & Bill Pro** is an auto-renewing subscription, billed monthly or yearly through
+Google Play, that removes the order limit and all ads while it is active. In particular:
+
+*   The price and billing period are shown in the app and by Google Play before you
+    subscribe, in your local currency, and may include tax.
+*   New subscribers may be offered a free trial. If you do not cancel before the trial ends,
+    the subscription starts and you are charged at the end of the trial.
+*   The subscription renews automatically at the end of each period until you cancel it.
+    You can cancel at any time in Google Play › Payments & subscriptions; you keep Pro until
+    the end of the period you have paid for.
+*   Payment, refunds and receipts are handled by Google Play under its terms. Uninstalling
+    the app does not cancel a subscription.
+*   If the price changes, Google Play will tell you in advance as its rules require.
+*   When a subscription ends, the order limit and ads return. Nothing you have recorded is
+    deleted.
+
+The features included in Pro may change in a future version, but Pro will always remove the
+order limit and the ads for as long as it is active.
 
 ## 7. Third-party services
 
-The app uses the Meta (Facebook) SDK to measure Brush & Bill's own ads, and is delivered and
-updated through Google Play. Those services are governed by their own terms and policies, and
-CrunchCode Labs is not responsible for them.
+The app relies on Google AdMob for ads, Google Play for delivery, updates and subscriptions,
+and the Meta (Facebook) SDK to measure Brush & Bill's own ads. Those services are governed by
+their own terms and policies, and CrunchCode Labs is not responsible for them. Advertisements
+are provided by third parties; CrunchCode Labs does not endorse the products they promote.
 
 ## 8. Your data, backups and exports
 
@@ -98,7 +120,9 @@ stored data.
 ## 12. Consumer law
 
 Nothing in these Terms excludes, restricts or modifies any right or remedy you have under a
-consumer protection law of the country where you live that cannot lawfully be excluded.
+consumer protection law of the country where you live that cannot lawfully be excluded,
+including any that apply to the Brush & Bill Pro subscription. Where such a law allows
+liability to be limited, it is limited to supplying the subscription again or refunding it.
 
 ## 13. Updates and availability
 

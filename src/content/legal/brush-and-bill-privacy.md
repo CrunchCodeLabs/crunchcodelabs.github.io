@@ -35,10 +35,11 @@ The running timer and deadline reminders are shown and scheduled on your phone b
 
 ## Information collected by services the app uses
 
+*   **Google AdMob** shows ads marked "Ad" below the orders list and in Reports to people who don't have Brush & Bill Pro. It may collect your device's advertising ID, device and app information, and an approximate location based on your IP address, to show and measure ads and to prevent fraud. Where the law requires it, the app asks for your consent before ads are shown or personalised. You can reset or delete your advertising ID in your Android settings. Brush & Bill Pro removes all ads, and the ads SDK is not started for Pro users.
 *   **Meta (Facebook) SDK** tells Meta when the app is installed and opened, and when you finish setup or add your first order, together with your device's advertising ID and device information. We use this to measure and improve our ads for Brush & Bill on Facebook and Instagram. No order, price, customer, photo or anything else you type is sent. Meta's use of this information is described in its [privacy policy](https://www.facebook.com/privacy/policy/). You can limit it by resetting or deleting your advertising ID in your Android settings.
-*   **Google Play** handles installs and app updates under Google's own terms, described in Google's [privacy policy](https://policies.google.com/privacy).
+*   **Google Play** handles installs, app updates and the Brush & Bill Pro subscription under Google's own terms. When you subscribe, Google processes the payment; we receive confirmation that the subscription is active, not your payment details. The app asks Google Play whether your subscription is active when it starts.
 
-Brush & Bill shows no ads and contains no other analytics or crash-reporting services.
+Google's use of this information is described in its [privacy policy](https://policies.google.com/privacy) and in [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites). Brush & Bill contains no other analytics or crash-reporting services.
 
 ## What we don't do
 
