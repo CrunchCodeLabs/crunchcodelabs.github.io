@@ -49,7 +49,8 @@ const MBT = join(SIBLINGS, 'MyBookTrail', 'listing-resources', 'site');
 const PMF = join(SIBLINGS, 'PureMathematicsSinhala', 'listing-resources');
 const MER = join(SIBLINGS, 'Meritly', 'listing-resources');
 const PDM = join(SIBLINGS, 'PayDayMate', 'docs', 'play-store');
-const VAN = join(SIBLINGS, 'CarvanMate', 'docs', 'legal');
+const VAN = join(SIBLINGS, 'VanReady', 'docs', 'legal');
+const BNB = join(SIBLINGS, 'BrushAndBill', 'docs', 'legal');
 
 const PRIVACY = { kind: 'privacy', title: 'Privacy Policy' };
 const TERMS = { kind: 'terms', title: 'Terms & Conditions' };
@@ -65,6 +66,8 @@ const JOBS = [
   { app: 'payday-mate', ...TERMS, src: join(PDM, 'terms.md') },
   { app: 'vanready', ...PRIVACY, src: join(VAN, 'vanready-privacy.md') },
   { app: 'vanready', ...TERMS, src: join(VAN, 'vanready-terms.md') },
+  { app: 'brush-and-bill', ...PRIVACY, src: join(BNB, 'brush-and-bill-privacy.md') },
+  { app: 'brush-and-bill', ...TERMS, src: join(BNB, 'brush-and-bill-terms.md') },
 ];
 
 function fromHtml(html) {

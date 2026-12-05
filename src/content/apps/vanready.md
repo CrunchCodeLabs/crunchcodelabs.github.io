@@ -2,13 +2,14 @@
 name: VanReady
 tagline: Know your caravan is ready before every trip. Service log, tyre age and checks.
 category: Auto & Vehicles
-status: coming-soon
+status: live
 order: 5
 accent: '#00704A'
 accentDeep: '#0E3A30'
 packageId: com.crunchcodelabs.vanready
 version: '1.0.0'
 platforms: [android]
+playUrl: https://play.google.com/store/apps/details?id=com.crunchcodelabs.vanready
 icon: vanready/icon.png
 feature: vanready/feature.png
 screenshots:
