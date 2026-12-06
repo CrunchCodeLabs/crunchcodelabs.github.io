@@ -51,6 +51,7 @@ const MER = join(SIBLINGS, 'Meritly', 'listing-resources');
 const PDM = join(SIBLINGS, 'PayDayMate', 'docs', 'play-store');
 const VAN = join(SIBLINGS, 'VanReady', 'docs', 'legal');
 const BNB = join(SIBLINGS, 'BrushAndBill', 'docs', 'legal');
+const DRL = join(SIBLINGS, 'DroneLog', 'docs', 'legal');
 
 const PRIVACY = { kind: 'privacy', title: 'Privacy Policy' };
 const TERMS = { kind: 'terms', title: 'Terms & Conditions' };
@@ -68,6 +69,7 @@ const JOBS = [
   { app: 'vanready', ...TERMS, src: join(VAN, 'vanready-terms.md') },
   { app: 'brush-and-bill', ...PRIVACY, src: join(BNB, 'brush-and-bill-privacy.md') },
   { app: 'brush-and-bill', ...TERMS, src: join(BNB, 'brush-and-bill-terms.md') },
+  { app: 'dronelog', ...PRIVACY, src: join(DRL, 'dronelog-privacy.md') },
 ];
 
 function fromHtml(html) {

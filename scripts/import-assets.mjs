@@ -88,6 +88,16 @@ const JOBS = [
     convert: [[join(SIBLINGS, 'VanReady/listing-resources/feature_graphic.png'), 'feature.png', 1488]],
     dirs: [[join(SIBLINGS, 'VanReady/listing-resources/screenshots/phone'), 'screens']],
   },
+  {
+    slug: 'dronelog',
+    files: [[join(SIBLINGS, 'DroneLog/listing-resources/playstore/app_icon_512.png'), 'icon.png']],
+    // 2048x1000 master; the 1024x500 Play export is too small for the rail.
+    convert: [
+      [join(SIBLINGS, 'DroneLog/listing-resources/playstore/feature_graphic_full.png'), 'feature.png', 1488],
+    ],
+    // Phone mockups only; the tablet set is for the Play listing.
+    dirs: [[join(SIBLINGS, 'DroneLog/listing-resources/screenshots/phone'), 'screens']],
+  },
 ];
 
 /*
