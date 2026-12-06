@@ -33,7 +33,7 @@ features:
   - title: Reminders before it's a problem
     body: Storage-charge alerts for packs left full, maintenance due, and a warning when a battery should retire.
   - title: Yours, offline
-    body: No account and no ads. Everything stays on your phone, with CSV export and optional Google Drive backup.
+    body: No account. Everything stays on your phone, with CSV export and optional Google Drive backup. DroneLog Pro, one payment, removes ads and adds flight paths, forecasts and a widget.
 support:
   email: crunchcodelabs@gmail.com
   donate: https://buymeacoffee.com/crunchcodelabs
@@ -55,6 +55,9 @@ Each aircraft keeps its flight hours, the hours on its current set of propellers
 tasks, due by hours, flights or days. Reminders tell you when a battery has been left fully
 charged too long, when maintenance is due, and when a pack has reached its limit.
 
-There's no account and no ads. Your logbook stays on your phone and works offline, with CSV
-export for spreadsheets, a one-file backup, and optional automatic backup to your own Google
-Drive.
+There's no account. Your logbook stays on your phone and works offline, with CSV export for
+spreadsheets, a one-file backup, and optional automatic backup to your own Google Drive.
+
+DroneLog is free with a few unobtrusive ads. DroneLog Pro is a single lifetime purchase that removes
+them and adds flight paths from DJI logs, battery retirement forecasts, a home-screen widget, three
+extra themes, bulk import and unlimited aircraft and batteries.
