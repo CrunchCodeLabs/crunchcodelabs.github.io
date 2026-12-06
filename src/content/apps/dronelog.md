@@ -13,14 +13,14 @@ icon: dronelog/icon.png
 feature: dronelog/feature.png
 screenshots:
   - dronelog/screens/01_fleet.png
-  - dronelog/screens/02_batteries.png
+  - dronelog/screens/02_batteries_grid.png
   - dronelog/screens/03_battery_detail.png
-  - dronelog/screens/04_flights.png
-  - dronelog/screens/05_aircraft.png
-  - dronelog/screens/06_flight_detail.png
+  - dronelog/screens/04_forecast.png
+  - dronelog/screens/05_flights.png
+  - dronelog/screens/06_flight_path.png
   - dronelog/screens/07_alerts.png
   - dronelog/screens/08_quicklog.png
-  - dronelog/screens/09_dark_batteries.png
+  - dronelog/screens/09_night.png
 features:
   - title: A health score for every battery
     body: Cycles, age, time left fully charged, cell drift and voltage sag add up to one score, with the reasons shown and a trend over time.
