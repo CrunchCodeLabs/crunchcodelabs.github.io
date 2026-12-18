@@ -2,13 +2,14 @@
 name: DroneLog
 tagline: Battery health and fleet logbook for drone pilots. Cycles, flight hours, props and maintenance, offline.
 category: Tools
-status: coming-soon
+status: live
 order: 7
 accent: '#0E8A86'
 accentDeep: '#0B143E'
 packageId: com.crunchcodelabs.dronelog
 version: '1.0.0'
 platforms: [android]
+playUrl: https://play.google.com/store/apps/details?id=com.crunchcodelabs.dronelog
 icon: dronelog/icon.png
 feature: dronelog/feature.png
 screenshots:
