@@ -17,3 +17,9 @@ node_modules/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Build outputs and promo videos (kept out of git)
+*.mp4
+*.aab
+*.apk
+app/release/
