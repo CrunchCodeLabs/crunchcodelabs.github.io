@@ -2,11 +2,11 @@
 app: my-book-trail
 kind: privacy
 title: Privacy Policy
-updated: 2026-09-27
+updated: 2026-12-27
 ---
-This privacy policy applies to the **My Book Trail** app for mobile devices, together with any related services operated by **Anjana Senanayake** (collectively, the “Application”). Anjana Senanayake is hereby referred to as the “Service Provider”.
+This privacy policy applies to the **My Book Trail** app for mobile devices, together with any related services operated by **Anjana Senanayake** (collectively, the “Application”). Anjana Senanayake is hereby referred to as the “Service Provider”. The iPhone version handles data differently: see section 14.
 
-Effective date: 26 July 2026
+Effective date: 27 December 2026
 
 ## 01 Information Collection and Use
 
@@ -103,7 +103,17 @@ The Service Provider may update this Privacy Policy from time to time, and will 
 
 Where processing is based on consent, you provide that consent by affirmatively opting in to the relevant feature or action. You may withdraw consent at any time without affecting processing carried out before withdrawal. Processing based on other lawful bases is carried out as described above.
 
-## 14 Contact Us
+## 14 iPhone App
+
+The iPhone version of My Book Trail contains no advertising or tracking, and the Service Provider does not receive any data from it. The parts of this policy about advertising, automatically collected data and third-party sharing apply only to the Android version.
+
+Your library is stored on your iPhone. If you choose to connect Google Drive, a backup is saved in a private app folder in your own Google Drive, which the Service Provider cannot access. You can disconnect at any time in Settings.
+
+Signing in is handled by Google’s own sign-in component, which may collect your name, email address, phone number, approximate location, account and device identifiers and usage data, for signing you in and for Google’s analytics, under [Google’s Privacy Policy](https://policies.google.com/privacy). If you don’t connect Google Drive, this does not happen.
+
+When you search for a book or scan a barcode, the search text or ISBN is sent to Google Books to find it. The camera is used only to scan barcodes and take cover photos.
+
+## 15 Contact Us
 
 If you have any questions regarding privacy while using the Application, or about these practices, please contact the Service Provider by email.
 
