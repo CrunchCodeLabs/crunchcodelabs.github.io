@@ -2,14 +2,14 @@
 app: al-pure-mathematics
 kind: terms
 title: Terms & Conditions
-updated: 2026-09-27
+updated: 2026-12-27
 ---
 These Terms govern your use of **A/L Pure Mathematics** (Android package
-`com.crunchcode.alpuremathematics`), published by **CrunchCode Labs**. Please read them
+and iPhone/iPad bundle ID `com.crunchcode.alpuremathematics`), published by **CrunchCode Labs**. Please read them
 together with the [Privacy Policy](https://www.crunchcodelabs.dev/apps/al-pure-mathematics/privacy/), which explains what information the app
 handles and why.
 
-Effective date: 27 September 2026
+Effective date: 27 December 2026
 
 ## 1. Accepting these terms
 
@@ -58,14 +58,14 @@ Watching a video is always your choice. The three free daily questions and the e
 formula reference work without one. The number of free and unlockable questions may change
 in a future version.
 
-Advertisements are supplied by Google AdMob, and the app reports installs and launches to
+Advertisements are supplied by Google AdMob, and the Android app reports installs and launches to
 Meta for advertising measurement. Both are described in the Privacy Policy, and both are
 subject to your consent where the law requires it.
 
 ## 7. Third-party services
 
-The app relies on services provided by Google (advertising, Android backup) and Meta
-(advertising measurement). Those services are governed by their own terms and policies,
+The app relies on services provided by Google (advertising, Android backup) and, on
+Android only, Meta (advertising measurement). Those services are governed by their own terms and policies,
 and CrunchCode Labs is not responsible for them. Advertisements are provided by third
 parties; CrunchCode Labs does not endorse the products they promote.
 
@@ -109,7 +109,7 @@ mandatory consumer protection you have under the laws of the country where you l
 ## 14. Changes to these terms
 
 These Terms may be updated when the app changes. The effective date above will change when
-they do, and significant changes will be noted in the Play Store release notes. Continuing
+they do, and significant changes will be noted in the store release notes. Continuing
 to use the app after a change means you accept the updated Terms.
 
 ## 15. Contact
