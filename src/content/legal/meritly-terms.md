@@ -2,14 +2,14 @@
 app: meritly
 kind: terms
 title: Terms & Conditions
-updated: 2026-11-07
+updated: 2026-12-27
 ---
-These Terms govern your use of **Meritly** (Android package `com.crunchcodelabs.meritly`),
+These Terms govern your use of **Meritly** for Android, iPhone and iPad (`com.crunchcodelabs.meritly`),
 published by **CrunchCode Labs**. Please read them together with the
 [Privacy Policy](https://www.crunchcodelabs.dev/apps/meritly/privacy/), which explains what information the app handles
 and why.
 
-Effective date: 7 November 2026
+Effective date: 27 December 2026
 
 ## 1. Accepting these terms
 
@@ -76,7 +76,7 @@ its branding.
 The app is provided **as is** and **as available**, without warranties of any kind, express
 or implied, to the fullest extent the law allows. CrunchCode Labs does not promise that the
 app will be uninterrupted, error-free or compatible with every device, or that reminders
-will always be delivered, since Android may delay or block notifications.
+will always be delivered, since your device may delay or block notifications.
 
 ## 11. Limitation of liability
 
@@ -104,7 +104,7 @@ mandatory consumer protection you have under the laws of the country where you l
 ## 15. Changes to these terms
 
 These Terms may be updated when the app changes. The effective date above will change when
-they do, and significant changes will be noted in the Play Store release notes. Continuing
+they do, and significant changes will be noted in the store release notes. Continuing
 to use the app after a change means you accept the updated Terms.
 
 ## 16. Contact
