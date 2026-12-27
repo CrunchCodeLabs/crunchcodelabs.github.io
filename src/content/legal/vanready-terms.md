@@ -2,14 +2,14 @@
 app: vanready
 kind: terms
 title: Terms & Conditions
-updated: 2026-11-23
+updated: 2026-12-27
 ---
-These Terms govern your use of **VanReady** (Android package
-`com.crunchcodelabs.vanready`), published by **CrunchCode Labs**. Please read them together
+These Terms govern your use of **VanReady** (Android package and
+iPhone and iPad bundle ID `com.crunchcodelabs.vanready`), published by **CrunchCode Labs**. Please read them together
 with the [Privacy Policy](https://www.crunchcodelabs.dev/apps/vanready/privacy/), which explains what information the
 app handles and why.
 
-Effective date: 23 November 2026
+Effective date: 27 December 2026
 
 ## 1. Accepting these terms
 
@@ -62,6 +62,9 @@ When using the app, you agree not to:
 
 ## 6. Rewarded ads and Ad-free for life
 
+The iPhone and iPad app is currently free, with no ads and nothing to buy, so this section
+applies to the Android app.
+
 The app is free and supported by ads from Google AdMob. An ad marked "Ad" may appear among
 the content of some screens, currently Ready, the end of a check and the Logbook. A few features, currently adding a
 second van, exporting a PDF and reading an invoice from a photo, also ask you to watch a short
@@ -69,16 +72,16 @@ rewarded video ad each time. Watching is always your choice. If no ad is availab
 feature may be let through without one.
 
 You can instead buy **Ad-free for life**, a one-off in-app purchase through Google Play that
-removes those ads and the rewarded ads for as long as the app is offered. It is linked to your Google account and
-can be restored on another device with "Restore purchases". Payment, refunds and receipts are
-handled by Google Play under its terms. Which features use an ad may change in a future
+removes those ads and the rewarded ads for as long as the app is offered. It is linked to your Google
+account and can be restored on another Android device with "Restore purchases"; it does not carry
+over to iPhone or iPad. Payment, refunds and receipts are handled by Google Play under its terms. Which features use an ad may change in a future
 version, but Ad-free for life will continue to remove the ads for the features it covers.
 
 ## 7. Third-party services
 
 The app relies on services provided by Google, including AdMob, Firebase (analytics and crash
-reporting), ML Kit (on-device text recognition) and Google Play, and the Meta (Facebook) SDK
-for measuring VanReady's own ads. Those services are governed by
+reporting), ML Kit (on-device text recognition on Android) and Google Play, by Apple, including
+the App Store, and, on Android only, by the Meta (Facebook) SDK for measuring VanReady's own ads. Those services are governed by
 their own terms and policies, and CrunchCode Labs is not responsible for them. Advertisements
 are provided by third parties; CrunchCode Labs does not endorse the products they promote.
 
@@ -102,7 +105,7 @@ To the fullest extent the law allows, the app is provided **as is** and **as ava
 without warranties of any kind, express or implied, including that its due dates, readings
 or reminders are accurate, complete or delivered on time. CrunchCode Labs does not promise
 that the app will be uninterrupted, error-free or compatible with every device, or that
-Android will deliver every notification.
+your phone will deliver every notification.
 
 ## 11. Limitation of liability
 
@@ -140,7 +143,7 @@ including the Australian Consumer Law.
 ## 16. Changes to these terms
 
 These Terms may be updated when the app changes. The effective date above will change when
-they do, and significant changes will be noted in the Play Store release notes. Continuing to
+they do, and significant changes will be noted in the app's store release notes. Continuing to
 use the app after a change means you accept the updated Terms.
 
 ## 17. Contact
