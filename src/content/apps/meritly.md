@@ -8,8 +8,9 @@ accent: '#506038'
 accentDeep: '#2C3A1C'
 packageId: com.crunchcodelabs.meritly
 version: '1.0.0'
-platforms: [android]
+platforms: [android, ios]
 playUrl: https://play.google.com/store/apps/details?id=com.crunchcodelabs.meritly
+appStoreUrl: https://apps.apple.com/app/id6852662565
 icon: meritly/icon.png
 feature: meritly/feature.png
 screenshots:
@@ -31,7 +32,7 @@ features:
   - title: Goals with gentle nudges
     body: Monthly and yearly goals, with daily or weekly reminders that carry an inspiring quote.
   - title: Private, calm and yours
-    body: Kept on your phone, with optional backup to your own Google Drive.
+    body: Kept on your device, with optional backup to your own Google Drive.
   - title: Free, with nothing to sell
     body: No ads, no purchases, no subscriptions. Made as a good deed, not a business.
 support:
@@ -53,5 +54,5 @@ purchases, no subscriptions and nothing to unlock, and the app makes no money in
 form. It was made as a good deed of its own, a small gift to anyone who wants to do a
 little more good in the world.
 
-There are no accounts either. Everything is stored on your phone, and you can back it up
+There are no accounts either. Everything is stored on your device, and you can back it up
 to your own Google Drive if you choose.

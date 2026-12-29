@@ -21,4 +21,4 @@ _No separate Branding/Promotion session exists for this folder; this was compile
 ## Domain
 - `crunchcodelabs.dev` (www canonical) on GitHub Pages; privacy URLs follow `https://www.crunchcodelabs.dev/apps/<slug>/privacy/` and `/terms/` — these are the URLs used in Play Console listings
 - Legal jurisdiction used in terms: Sri Lanka
-- Meritly's privacy policy and terms cover Android, iPhone and iPad (27 Dec 2026). Add `ios` and `appStoreUrl` to its app entry once Apple approves it (Apple ID 6852662565)
+- Meritly is live on Google Play and the App Store (28 Dec 2026); its entry links to both, and its privacy policy and terms cover Android, iPhone and iPad
