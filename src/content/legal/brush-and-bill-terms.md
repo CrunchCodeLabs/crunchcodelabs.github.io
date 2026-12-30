@@ -2,14 +2,14 @@
 app: brush-and-bill
 kind: terms
 title: Terms & Conditions
-updated: 2026-12-04
+updated: 2026-12-30
 ---
 These Terms govern your use of **Brush & Bill** (Android package
-`com.crunchcodelabs.brushandbill`), published by **CrunchCode Labs**. Please read them together
+and iPhone/iPad bundle ID `com.crunchcodelabs.brushandbill`), published by **CrunchCode Labs**. Please read them together
 with the [Privacy Policy](https://www.crunchcodelabs.dev/apps/brush-and-bill/privacy/), which explains what information the
 app handles and why.
 
-Effective date: 4 December 2026
+Effective date: 30 December 2026
 
 ## 1. Accepting these terms
 
@@ -41,7 +41,9 @@ What it shows depends entirely on the information you enter. In particular:
 ## 4. Your licence
 
 CrunchCode Labs gives you a personal, non-exclusive, non-transferable licence to install and
-use the app on Android devices you own or control, for your own painting business or hobby.
+use the app on Android, iPhone and iPad devices you own or control, for your own painting
+business or hobby. On iPhone and iPad, Apple's standard licence agreement for apps also
+applies.
 
 ## 5. Acceptable use
 
@@ -54,6 +56,11 @@ You agree not to:
 *   Use the app for anything unlawful
 
 ## 6. Free orders, Brush & Bill Pro and ads
+
+The iPhone and iPad app is currently free, with no order limit, no ads and nothing to buy, so
+the rest of this section covers the Android app. A later version for iPhone and iPad may
+introduce a limit on free orders, ads and a subscription; orders you have already added will
+stay available.
 
 The app is free to download. Without a subscription you can add up to **three orders** on an
 install; deleting an order does not give that slot back. Orders you have added stay available
@@ -82,8 +89,9 @@ order limit and the ads for as long as it is active.
 
 ## 7. Third-party services
 
-The app relies on Google AdMob for ads, Google Play for delivery, updates and subscriptions,
-and the Meta (Facebook) SDK to measure Brush & Bill's own ads. Those services are governed by
+The Android app relies on Google AdMob for ads, Google Play for delivery, updates and
+subscriptions, and the Meta (Facebook) SDK to measure Brush & Bill's own ads. The iPhone and
+iPad app relies on the App Store for delivery and updates. Those services are governed by
 their own terms and policies, and CrunchCode Labs is not responsible for them. Advertisements
 are provided by third parties; CrunchCode Labs does not endorse the products they promote.
 
@@ -108,7 +116,7 @@ To the fullest extent the law allows, the app is provided **as is** and **as ava
 without warranties of any kind, express or implied, including that its calculations, timers,
 invoices or reminders are accurate, complete or delivered on time. CrunchCode Labs does not
 promise that the app will be uninterrupted, error-free or compatible with every device, or
-that Android will deliver every notification.
+that your device will deliver every notification.
 
 ## 11. Limitation of liability
 
@@ -127,7 +135,7 @@ liability to be limited, it is limited to supplying the subscription again or re
 ## 13. Updates and availability
 
 The app may be updated, changed or withdrawn at any time. Updates are offered through Google
-Play. Some updates may be needed for the app to keep working.
+Play and the App Store. Some updates may be needed for the app to keep working.
 
 ## 14. Ending these terms
 
@@ -143,7 +151,7 @@ mandatory consumer protection you have under the laws of the country where you l
 ## 16. Changes to these terms
 
 These Terms may be updated when the app changes. The effective date above will change when
-they do, and significant changes will be noted in the Play Store release notes. Continuing to
+they do, and significant changes will be noted in the store release notes. Continuing to
 use the app after a change means you accept the updated Terms.
 
 ## 17. Contact
