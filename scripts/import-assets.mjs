@@ -106,6 +106,14 @@ const JOBS = [
     ],
     dirs: [[join(SIBLINGS, 'SpoolAndSell/store/screenshots/phone'), 'screens']],
   },
+  {
+    slug: 'ownerbook',
+    files: [
+      [join(SIBLINGS, 'OwnerBook/store/play-icon-512.png'), 'icon.png'],
+      [join(SIBLINGS, 'OwnerBook/store/google-play/feature-graphic.png'), 'feature.png'],
+    ],
+    dirs: [[join(SIBLINGS, 'OwnerBook/store/google-play/phone'), 'screens']],
+  },
 ];
 
 /*

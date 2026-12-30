@@ -53,6 +53,7 @@ const VAN = join(SIBLINGS, 'VanReady', 'docs', 'legal');
 const BNB = join(SIBLINGS, 'BrushAndBill', 'docs', 'legal');
 const DRL = join(SIBLINGS, 'DroneLog', 'docs', 'legal');
 const SNS = join(SIBLINGS, 'SpoolAndSell', 'docs', 'legal');
+const OWN = join(SIBLINGS, 'OwnerBook', 'docs', 'legal');
 
 const PRIVACY = { kind: 'privacy', title: 'Privacy Policy' };
 const TERMS = { kind: 'terms', title: 'Terms & Conditions' };
@@ -73,6 +74,8 @@ const JOBS = [
   { app: 'dronelog', ...PRIVACY, src: join(DRL, 'dronelog-privacy.md') },
   { app: 'spool-and-sell', ...PRIVACY, src: join(SNS, 'spool-and-sell-privacy.md') },
   { app: 'spool-and-sell', ...TERMS, src: join(SNS, 'spool-and-sell-terms.md') },
+  { app: 'ownerbook', ...PRIVACY, src: join(OWN, 'ownerbook-privacy.md') },
+  { app: 'ownerbook', ...TERMS, src: join(OWN, 'ownerbook-terms.md') },
 ];
 
 function fromHtml(html) {

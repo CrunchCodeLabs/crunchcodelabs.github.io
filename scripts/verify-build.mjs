@@ -168,9 +168,9 @@ let bytes = 0;
 for (const f of images) bytes += (await stat(f)).size;
 const mb = bytes / 1024 / 1024;
 console.log(`Images: ${images.length} files, ${mb.toFixed(2)} MB`);
-// Seven apps with 8-9 phone screenshots each come to about 8 MB; raise this
+// Nine apps with 6-9 phone screenshots each come to about 9.5 MB; raise this
 // again only for a new app, never for one image that is unusually large.
-check(mb < 9, `Image payload is ${mb.toFixed(2)} MB — investigate before shipping`);
+check(mb < 10.5, `Image payload is ${mb.toFixed(2)} MB — investigate before shipping`);
 
 if (errors.length) {
   console.error(`\nBuild verification FAILED (${errors.length}):`);
