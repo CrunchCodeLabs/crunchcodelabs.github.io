@@ -98,6 +98,14 @@ const JOBS = [
     // Phone mockups only; the tablet set is for the Play listing.
     dirs: [[join(SIBLINGS, 'DroneLog/listing-resources/screenshots/phone'), 'screens']],
   },
+  {
+    slug: 'spool-and-sell',
+    files: [
+      [join(SIBLINGS, 'SpoolAndSell/store/listing/icon_512.png'), 'icon.png'],
+      [join(SIBLINGS, 'SpoolAndSell/store/listing/feature_graphic_1024x500.png'), 'feature.png'],
+    ],
+    dirs: [[join(SIBLINGS, 'SpoolAndSell/store/screenshots/phone'), 'screens']],
+  },
 ];
 
 /*

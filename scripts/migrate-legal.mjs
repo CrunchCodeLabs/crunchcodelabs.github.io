@@ -52,6 +52,7 @@ const PDM = join(SIBLINGS, 'PayDayMate', 'docs', 'play-store');
 const VAN = join(SIBLINGS, 'VanReady', 'docs', 'legal');
 const BNB = join(SIBLINGS, 'BrushAndBill', 'docs', 'legal');
 const DRL = join(SIBLINGS, 'DroneLog', 'docs', 'legal');
+const SNS = join(SIBLINGS, 'SpoolAndSell', 'docs', 'legal');
 
 const PRIVACY = { kind: 'privacy', title: 'Privacy Policy' };
 const TERMS = { kind: 'terms', title: 'Terms & Conditions' };
@@ -70,6 +71,8 @@ const JOBS = [
   { app: 'brush-and-bill', ...PRIVACY, src: join(BNB, 'brush-and-bill-privacy.md') },
   { app: 'brush-and-bill', ...TERMS, src: join(BNB, 'brush-and-bill-terms.md') },
   { app: 'dronelog', ...PRIVACY, src: join(DRL, 'dronelog-privacy.md') },
+  { app: 'spool-and-sell', ...PRIVACY, src: join(SNS, 'spool-and-sell-privacy.md') },
+  { app: 'spool-and-sell', ...TERMS, src: join(SNS, 'spool-and-sell-terms.md') },
 ];
 
 function fromHtml(html) {

@@ -40,6 +40,7 @@ Astro 7.3 (static, essentially zero client JS) · content collections (`src/cont
 | vanready | VanReady (`com.crunchcodelabs.vanready`) | Live |
 | brush-and-bill | Brush & Bill (AdMob + Pro subscription covered in legal) | Coming soon |
 | dronelog | DroneLog (ads + DroneLog Pro) | Live |
+| spool-and-sell | Spool & Sell (`com.crunchcodelabs.spoolandsell`), no ads, one-time Pro on Android | Coming soon |
 
 ## Develop
 ```powershell
