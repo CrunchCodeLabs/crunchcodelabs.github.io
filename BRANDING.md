@@ -22,3 +22,4 @@ _No separate Branding/Promotion session exists for this folder; this was compile
 - `crunchcodelabs.dev` (www canonical) on GitHub Pages; privacy URLs follow `https://www.crunchcodelabs.dev/apps/<slug>/privacy/` and `/terms/` — these are the URLs used in Play Console listings
 - Legal jurisdiction used in terms: Sri Lanka
 - Meritly is live on Google Play and the App Store (28 Dec 2026); its entry links to both, and its privacy policy and terms cover Android, iPhone and iPad
+- DroneLog is live on Google Play and the App Store (29 Dec 2026); its entry links to both, and says what's free on iPhone and iPad and what's Pro on Android

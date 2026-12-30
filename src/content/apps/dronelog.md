@@ -8,8 +8,9 @@ accent: '#0E8A86'
 accentDeep: '#0B143E'
 packageId: com.crunchcodelabs.dronelog
 version: '1.0.0'
-platforms: [android]
+platforms: [android, ios]
 playUrl: https://play.google.com/store/apps/details?id=com.crunchcodelabs.dronelog
+appStoreUrl: https://apps.apple.com/app/id6852766024
 icon: dronelog/icon.png
 feature: dronelog/feature.png
 screenshots:
@@ -34,7 +35,7 @@ features:
   - title: Reminders before it's a problem
     body: Storage-charge alerts for packs left full, maintenance due, and a warning when a battery should retire.
   - title: Yours, offline
-    body: No account. Everything stays on your phone, with CSV export and optional Google Drive backup. DroneLog Pro, one payment, removes ads and adds flight paths, forecasts and a widget.
+    body: No account. Everything stays on your device, with CSV export and optional Google Drive backup. On Android, DroneLog Pro is one payment that removes ads and adds flight paths, forecasts and a widget. On iPhone and iPad they're all included.
 support:
   email: crunchcodelabs@gmail.com
   donate: https://buymeacoffee.com/crunchcodelabs
@@ -56,9 +57,11 @@ Each aircraft keeps its flight hours, the hours on its current set of propellers
 tasks, due by hours, flights or days. Reminders tell you when a battery has been left fully
 charged too long, when maintenance is due, and when a pack has reached its limit.
 
-There's no account. Your logbook stays on your phone and works offline, with CSV export for
+There's no account. Your logbook stays on your device and works offline, with CSV export for
 spreadsheets, a one-file backup, and optional automatic backup to your own Google Drive.
 
-DroneLog is free with a few unobtrusive ads. DroneLog Pro is a single lifetime purchase that removes
-them and adds flight paths from DJI logs, battery retirement forecasts, a home-screen widget, three
+On iPhone and iPad, DroneLog is free with no ads, and every feature is included.
+
+On Android, DroneLog is free with a few unobtrusive ads. DroneLog Pro is a single lifetime purchase
+that removes them and adds flight paths from DJI logs, battery retirement forecasts, a home-screen widget, three
 extra themes, bulk import and unlimited aircraft and batteries.
